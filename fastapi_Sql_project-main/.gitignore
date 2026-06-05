@@ -1,0 +1,33 @@
+# Python virtual environment — never commit this
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# SQLite database file — contains real data, exclude from source control
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Environment variable files — never commit secrets
+.env
+.env.*
+*.env
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build / distribution
+dist/
+build/
+*.egg-info/
