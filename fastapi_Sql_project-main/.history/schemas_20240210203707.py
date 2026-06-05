@@ -1,1 +1,0 @@
-def individual_ser
